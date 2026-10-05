@@ -84,3 +84,6 @@ re-run the eval script and compare hit-rate across settings.
 This is a single-pass retrieval-then-generation pipeline — a standard RAG
 architecture, not an agentic system. There's no multi-step reasoning, tool
 use, or looping decision-making by the LLM.
+
+
+## CAUTION: THIS IS AN ONGOING PROJECT, AND IS TIMELY UPDATED AFTER EXPECTED RESULTS ARE ACHIEVED.
